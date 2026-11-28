@@ -26,5 +26,3 @@ python scripts/smoke_vlm.py
 ```
 
 Copy the block that starts with `MODEL:` through the `ROWS` lines and paste it back. Do not edit the numbers.
-
-Private repo. If clone asks for a login, use a GitHub personal access token as the password, or `gh auth login` first.
